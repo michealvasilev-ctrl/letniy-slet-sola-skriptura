@@ -1,4 +1,17 @@
-import { MapPin, Calendar, ArrowDown, ExternalLink } from "lucide-react";
+import {
+  MapPin,
+  Calendar,
+  ArrowDown,
+  ExternalLink,
+  BookOpen,
+  Users,
+  HeartHandshake,
+  Mountain,
+  HeartPulse,
+  Music,
+  Heart,
+  Sunrise,
+} from "lucide-react";
 
 export default function HomePage() {
   return (
@@ -64,6 +77,87 @@ export default function HomePage() {
           </p>
         </div>
       </section>
+
+      <section className="py-20 px-4 bg-gradient-to-b from-background to-muted/30">
+        <div className="max-w-6xl mx-auto animate-in fade-in slide-in-from-bottom-4 duration-700">
+          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl text-center">
+            Что вас ждёт
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-center mt-4 leading-relaxed">
+            Каждый день слёта наполнен событиями, которые помогают укрепить
+            веру, найти друзей и отдохнуть душой
+          </p>
+          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {benefits.map((benefit) => (
+              <div
+                key={benefit.title}
+                className="card-hover group rounded-xl border bg-card p-6 flex flex-col items-start gap-4"
+              >
+                <div className="rounded-lg bg-primary/10 p-3 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                  <benefit.icon className="h-6 w-6" />
+                </div>
+                <h3 className="text-lg font-semibold text-foreground">
+                  {benefit.title}
+                </h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  {benefit.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   );
 }
+
+const benefits = [
+  {
+    icon: BookOpen,
+    title: "Библейские уроки",
+    description:
+      "Ежедневные занятия с преподавателями из разных городов — глубокое изучение Писания в формате лекций и обсуждений.",
+  },
+  {
+    icon: Users,
+    title: "Общение и знакомства",
+    description:
+      "Тёплая атмосфера братского общения, новые друзья из разных городов и церквей, настольные игры и вечерние беседы у костра.",
+  },
+  {
+    icon: HeartHandshake,
+    title: "Молитвенное единство",
+    description:
+      "Совместные молитвы, молитвенные группы и личное время перед Богом — возможность поддержать друг друга в вере.",
+  },
+  {
+    icon: Mountain,
+    title: "Природа и активный отдых",
+    description:
+      "Восхождение на Лаго-Наки, прогулки по горам, водопады Руфабго и горячие источники — для любителей активного отдыха.",
+  },
+  {
+    icon: HeartPulse,
+    title: "Служение здоровья",
+    description:
+      "Медицинская помощь и консультации, забота о физическом благополучии участников на протяжении всего слёта.",
+  },
+  {
+    icon: Music,
+    title: "Прославление",
+    description:
+      "Живое музыкальное прославление под гитару, пение а капелла и общие вечера хвалы — душевное и радостное время.",
+  },
+  {
+    icon: Heart,
+    title: "Семейная атмосфера",
+    description:
+      "Слёт проходит как одна большая семья — здесь рады и взрослым, и детям. Для детей до 7 лет участие бесплатно.",
+  },
+  {
+    icon: Sunrise,
+    title: "Тихое время с Богом",
+    description:
+      "Утренние и вечерние часы для личной молитвы, размышлений над Библией и единения с Богом на лоне природы.",
+  },
+];

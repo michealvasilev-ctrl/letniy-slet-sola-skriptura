@@ -58,8 +58,8 @@ tasks:
     depends_on:
       - task-001
     related_feature: Что вас ждёт — преимущества
-    status: pending
-    summary: null
+    status: completed
+    summary: "Реализован блок «Что вас ждёт» — секция с 8 карточками-преимуществами. Каждая карточка содержит иконку lucide-react (BookOpen, Users, HeartHandshake, Mountain, HeartPulse, Music, Heart, Sunrise), заголовок и описание. Адаптивная сетка 3/2/1 колонки (lg/sm/default) с помощью Tailwind Grid. Основная реализация: app/page.tsx:81–109."
   - id: task-004
     phase: mvp
     title: Блок «Программа дня»
