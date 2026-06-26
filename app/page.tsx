@@ -1,3 +1,4 @@
+import { ProgrammaDnya } from "@/components/programma-dnya";
 import {
   MapPin,
   Calendar,
@@ -107,6 +108,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <ProgrammaDnya />
     </>
   );
 }
