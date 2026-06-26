@@ -40,8 +40,8 @@ tasks:
     depends_on:
       - task-001
     related_feature: Hero-блок с фото-подложкой
-    status: pending
-    summary: null
+    status: completed
+    summary: "Реализован полноэкранный hero-блок с фоновым изображением горной природы (загружено с Unsplash, сохранено в public/assets/mountain-hero-lg.jpg). Слева добавлен тёмный градиент (bg-gradient-to-r from-black/75 via-black/40 to-transparent) для читаемости. Крупный светлый заголовок «Летний слёт «Сола Скриптура»», подзаголовок с приглашением, даты, место, координаты и ссылка на Яндекс.Карты. Адаптация под мобильные через responsive-классы Tailwind. Основная реализация: app/page.tsx."
   - id: task-003
     phase: mvp
     title: Блок «Что вас ждёт» — преимущества
