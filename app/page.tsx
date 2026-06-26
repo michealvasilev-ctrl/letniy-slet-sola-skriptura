@@ -2,6 +2,7 @@ import { ProgrammaDnya } from "@/components/programma-dnya";
 import { Speakers } from "@/components/speakers";
 import { Conditions } from "@/components/conditions";
 import { Registration } from "@/components/registration";
+import { Blessing } from "@/components/blessing";
 import {
   MapPin,
   Calendar,
@@ -119,6 +120,8 @@ export default function HomePage() {
       <Conditions />
 
       <Registration />
+
+      <Blessing />
     </>
   );
 }
